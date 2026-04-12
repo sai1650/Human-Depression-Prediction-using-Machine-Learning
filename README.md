@@ -14,6 +14,7 @@ It analyzes input features and classifies whether an individual is likely to exp
 * Detect depression using data-driven approaches
 * Apply machine learning classification algorithms
 * Support early mental health diagnosis
+* it is mainly classified into 16 classes
 
 ---
 
