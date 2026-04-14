@@ -24,6 +24,7 @@ It analyzes input features and classifies whether an individual is likely to exp
 * Pandas, NumPy
 * Scikit-learn
 * Jupyter Notebook
+* Google colab
 
 ---
 
