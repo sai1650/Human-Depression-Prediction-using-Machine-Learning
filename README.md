@@ -8,6 +8,7 @@ This project aims to predict depression using machine learning techniques.
 It analyzes input features and classifies whether an individual is likely to experience depression, helping enable early mental health detection.
 
 ---
+it will  predict that he will go depression or not
 
 ## 🎯 Objectives
 
