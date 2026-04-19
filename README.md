@@ -66,8 +66,7 @@ it will  predict that he will go depression or not
    jupyter notebook
    ```
 4. Run all cells
-5.
----
+5.google colab
 
 ## 📌 Future Improvements
 
